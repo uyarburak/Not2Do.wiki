@@ -108,7 +108,7 @@
     });
   ```
 
-**Show User's profile**
+**Follow**
 ----
   Follows given username
 
@@ -162,9 +162,9 @@
     });
   ```
 
-**Show User's profile**
+**Unfollow**
 ----
-  Follows given username
+  Unfollows given username
 
 * **URL**
 
@@ -276,9 +276,9 @@
     });
   ```
 
-**Show Timeline**
+**Show Friends Timeline**
 ----
-  Returns not2dos json data from user.s followings.
+  Returns not2dos json data from users followings.
 
 * **URL**
 
@@ -408,7 +408,7 @@
     });
   ```
 
-**Show User's profile**
+**Create Not2Do**
 ----
   Creates a Not2Do
 
@@ -465,7 +465,7 @@
     });
   ```
 
-**Show Participants of Not2Do**
+**Show Participants**
 ----
   Gets participants of a given not2do
 
@@ -530,7 +530,7 @@
     });
   ```
 
-**Show User's profile**
+**New Participate**
 ----
   Participate given not2do_id
 
@@ -600,7 +600,7 @@
     });
   ```
 
-**Show User's profile**
+**Report Participate**
 ----
   Participate given not2do_id
 
@@ -668,7 +668,7 @@
       }
     });
   ```
-**Show Timeline**
+**Show Global Timeline**
 ----
   Returns json data about entire timeline
 
