@@ -12,7 +12,8 @@
 [Report Failure](#report)
 [Global Timeline](#timeline)
 [Show User](#profile)
-<a name="login"/>
+
+<a name="login"></a>
 **Login**
 ----
   Returns a token for the user.
@@ -61,7 +62,7 @@
       }
     });
   ```
-<a name="signup"/>
+<a name="signup"></a>
 **Signup**
 ----
   Register the given user and returns a token for the user.
@@ -119,7 +120,7 @@
       }
     });
   ```
-<a name="follow"/>
+<a name="follow"></a>
 **Follow**
 ----
   Follows given username
@@ -173,7 +174,7 @@
       }
     });
   ```
-<a name="unfollow"/>
+<a name="unfollow"></a>
 **Unfollow**
 ----
   Unfollows given username
@@ -227,7 +228,7 @@
       }
     });
   ```
-<a name="get_not2do"/>
+<a name="get_not2do"></a>
 **Show a Not2Do**
 ----
   Gets a Not2Do
@@ -287,7 +288,7 @@
       }
     });
   ```
-<a name="following_timeline"/>
+<a name="following_timeline"></a>
 **Show Friends Timeline**
 ----
   Returns not2dos json data from users followings.
@@ -345,7 +346,7 @@
       }
     });
   ```
-<a name="my_profile"/>
+<a name="my_profile"></a>
 **Show User's profile**
 ----
   Returns json data about a single user.
@@ -419,7 +420,7 @@
       }
     });
   ```
-<a name="new_not2do"/>
+<a name="new_not2do"></a>
 **Create Not2Do**
 ----
   Creates a Not2Do
@@ -476,7 +477,7 @@
       }
     });
   ```
-<a name="participants"/>
+<a name="participants"></a>
 **Show Participants**
 ----
   Gets participants of a given not2do
@@ -541,7 +542,7 @@
       }
     });
   ```
-<a name="participate"/>
+<a name="participate"></a>
 **New Participate**
 ----
   Participate given not2do_id
@@ -611,7 +612,7 @@
       }
     });
   ```
-<a name="report"/>
+<a name="report"></a>
 **Report Participate**
 ----
   Participate given not2do_id
@@ -680,7 +681,7 @@
       }
     });
   ```
-<a name="timeline"/>
+<a name="timeline"></a>
 **Show Global Timeline**
 ----
   Returns json data about entire timeline
@@ -738,7 +739,7 @@
       }
     });
   ```
-<a name="profile"/>
+<a name="profile"></a>
 **Show User**
 ----
   Returns json data about a single user.
