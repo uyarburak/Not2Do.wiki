@@ -668,3 +668,129 @@
       }
     });
   ```
+**Show Timeline**
+----
+  Returns json data about entire timeline
+
+* **URL**
+
+  /api/v1/timeline/:less
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   `less=[numeric]`
+
+* **Data Params**
+
+    ```javascript
+    {
+        username : [string],
+        token : [alphanumeric]
+    }
+  ```
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+  ```javascript
+    {
+        not2dos: [
+            {not2do_id: 1234, username: "johndoe", name: "John", surname: "Doe", pp_url: null, content: "I wont smoke", created_at: "2017-07-02 16:08:02 +0000", participants: 135, failed: -1},
+            {not2do_id: 1235, username: "johndoe2", name: "John", surname: "Doe", pp_url: null, content: "I wont drink", created_at: "2017-07-01 16:08:02 +0000", participants: 123, failed: 1}
+        ]
+    }
+  ```
+ 
+* **Error Response:**
+
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/api/v1/timeline/28",
+      dataType: "json",
+      data: { username: username, token: token},
+      type : "POST",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+**Show User**
+----
+  Returns json data about a single user.
+
+* **URL**
+
+  /api/v1/user/:username
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   `username=[alphanumeric]`
+
+* **Data Params**
+
+    ```javascript
+    {
+        username : [string],
+        token : [alphanumeric]
+    }
+  ```
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+  ```javascript
+    {
+        user: { id: 24, username: "okapi", name: "Okapi", surname: "Tech.", pp_url: "https://asd.com/i.jpg, bio: "wowow", followers: 23, followed: 245},
+        participating: [
+            {not2do_id: 1234, username: "johndoe", name: "John", surname: "Doe", pp_url: null, content: "I wont smoke", created_at: "2017-07-02 16:08:02 +0000", participants: 135, failed: 0},
+            {not2do_id: 1235, username: "johndoe2", name: "John", surname: "Doe", pp_url: null, content: "I wont drink", created_at: "2017-07-01 16:08:02 +0000", participants: 123, failed: 1}
+        ],
+        owning: [
+            {not2do_id: 12545, content: "I wont share picture on instagram", created_at: "2017-07-02 16:08:02 +0000", participants: 15, failed: 1},
+            {not2do_id: 12548, content: "I wont send snap to Kerim", created_at: "2017-07-01 16:08:02 +0000", participants: 12, failed: 0}
+        ]
+    }
+  ```
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "User doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/api/v1/user/okapi",
+      dataType: "json",
+      data: { username: username, token: token},
+      type : "GET",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
