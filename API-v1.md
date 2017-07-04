@@ -1,16 +1,28 @@
 ##### Table of Contents  
 [Login](#login)
+
 [Signup](#signup)
+
 [Follow](#follow)
+
 [Unfollow](#unfollow)
+
 [Show Not2Do](#get_not2do)
+
 [Friends Timeline](#following_timeline)
+
 [My Profile](#my_profile)
+
 [Create Not2Do](#new_not2do)
+
 [Show Participants](#participants)
+
 [Participate](#participate)
+
 [Report Failure](#report)
+
 [Global Timeline](#timeline)
+
 [Show User](#profile)
 
 <a name="login"></a>
