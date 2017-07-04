@@ -1,3 +1,18 @@
+##### Table of Contents  
+[Login](#login)
+[Signup](#signup)
+[Follow](#follow)
+[Unfollow](#unfollow)
+[Show Not2Do](#get_not2do)
+[Friends Timeline](#following_timeline)
+[My Profile](#my_profile)
+[Create Not2Do](#new_not2do)
+[Show Participants](#participants)
+[Participate](#participate)
+[Report Failure](#report)
+[Global Timeline](#timeline)
+[Show User](#profile)
+<a name="login"/>
 **Login**
 ----
   Returns a token for the user.
@@ -46,10 +61,7 @@
       }
     });
   ```
-
-
-
-
+<a name="signup"/>
 **Signup**
 ----
   Register the given user and returns a token for the user.
@@ -107,7 +119,7 @@
       }
     });
   ```
-
+<a name="follow"/>
 **Follow**
 ----
   Follows given username
@@ -161,7 +173,7 @@
       }
     });
   ```
-
+<a name="unfollow"/>
 **Unfollow**
 ----
   Unfollows given username
@@ -215,7 +227,7 @@
       }
     });
   ```
-
+<a name="get_not2do"/>
 **Show a Not2Do**
 ----
   Gets a Not2Do
@@ -275,7 +287,7 @@
       }
     });
   ```
-
+<a name="following_timeline"/>
 **Show Friends Timeline**
 ----
   Returns not2dos json data from users followings.
@@ -333,7 +345,7 @@
       }
     });
   ```
-
+<a name="my_profile"/>
 **Show User's profile**
 ----
   Returns json data about a single user.
@@ -407,7 +419,7 @@
       }
     });
   ```
-
+<a name="new_not2do"/>
 **Create Not2Do**
 ----
   Creates a Not2Do
@@ -464,7 +476,7 @@
       }
     });
   ```
-
+<a name="participants"/>
 **Show Participants**
 ----
   Gets participants of a given not2do
@@ -529,7 +541,7 @@
       }
     });
   ```
-
+<a name="participate"/>
 **New Participate**
 ----
   Participate given not2do_id
@@ -599,7 +611,7 @@
       }
     });
   ```
-
+<a name="report"/>
 **Report Participate**
 ----
   Participate given not2do_id
@@ -668,6 +680,7 @@
       }
     });
   ```
+<a name="timeline"/>
 **Show Global Timeline**
 ----
   Returns json data about entire timeline
@@ -725,7 +738,7 @@
       }
     });
   ```
-
+<a name="profile"/>
 **Show User**
 ----
   Returns json data about a single user.
